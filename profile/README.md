@@ -14,7 +14,8 @@ needs fixing, the assistant prepares the change and makes it only after you say 
 - **Claude Code**: [`agent-plugin`](https://github.com/loomascale/agent-plugin) · `/plugin marketplace add loomascale/agent-plugin` then `/plugin install loomascale@loomascale`
 - **Codex**: `codex plugin marketplace add loomascale/agent-plugin` then `codex plugin add loomascale@loomascale` · [setup guide](https://loomascale.com/connect-codex-to-google-ads)
 - **Gemini CLI**: `gemini extensions install https://github.com/loomascale/agent-plugin`
-- **Cursor, Grok Build, Antigravity, Hermes**: see the [agent-plugin README](https://github.com/loomascale/agent-plugin#install)
+- **Grok Build**: [LoomaScale in the Grok Build directory](https://grok-build.directory/plugins/loomascale) · open `/plugin`, search for **LoomaScale** and install
+- **Cursor, Antigravity, Hermes**: see the [agent-plugin README](https://github.com/loomascale/agent-plugin#install)
 - **Any MCP client**: add this server, then sign in to LoomaScale in your browser. No API key needed.
 
 ```json
