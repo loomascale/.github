@@ -1,5 +1,5 @@
 LoomaScale is a hosted MCP server that connects ChatGPT, Claude and coding agents to your Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads,
-Reddit Ads, Microsoft Ads (early access, read-only), Google Analytics 4, Tag Manager, Search Console, Merchant Center and
+Reddit Ads, Microsoft Ads, Google Analytics 4, Tag Manager, Search Console, Merchant Center and
 Business Profile. Every change is shown to you first and runs only after you
 approve it, and ad budgets are checked against a daily spend cap you set.
 
