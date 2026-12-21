@@ -24,5 +24,5 @@ Then ask: *"Find wasted spend in my Google Ads account over the last 30 days."*
 
 ## How much does it cost?
 
-A 7-day free trial with no card, then a permanent read-only Free plan.
+A 7-day free trial with no card, then a permanent **read-only Free forever plan**.
 [Plans and pricing](https://loomascale.com/pricing) · [loomascale.com](https://loomascale.com)
