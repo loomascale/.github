@@ -10,6 +10,7 @@ needs fixing, the assistant prepares the change and makes it only after you say 
 
 - **Claude**: connector in the [Claude directory](https://claude.ai/directory/loomascale) · [setup guide](https://loomascale.com/connect-claude-to-google-ads)
 - **ChatGPT**: available as a ChatGPT app · [setup guide](https://loomascale.com/connect-chatgpt-to-google-ads)
+- **Muse** (Meta AI): ask *"Connect LoomaScale as an MCP connector: https://api.loomascale.com/mcp — then walk me through signing in."*
 - **Claude Code**: [`agent-plugin`](https://github.com/loomascale/agent-plugin) · `/plugin marketplace add loomascale/agent-plugin` then `/plugin install loomascale@loomascale`
 - **Codex**: `codex plugin marketplace add loomascale/agent-plugin` then `codex plugin add loomascale@loomascale` · [setup guide](https://loomascale.com/connect-codex-to-google-ads)
 - **Gemini CLI**: `gemini extensions install https://github.com/loomascale/agent-plugin`
