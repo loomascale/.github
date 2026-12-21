@@ -4,8 +4,7 @@ Business Profile.
 
 Ask where your ad budget is being wasted, why conversions dropped or which search terms to
 block, and get the answer from your live accounts instead of exported reports. When something
-needs fixing, the assistant prepares the change and makes it only after you say yes, and it
-can never set a daily budget above the limit you choose.
+needs fixing, the assistant prepares the change and makes it only after you say yes.
 
 ## How do I connect my AI assistant? 🔌
 
