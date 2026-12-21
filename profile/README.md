@@ -1,7 +1,11 @@
 LoomaScale is a hosted MCP server that connects ChatGPT, Claude and coding agents to your Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads,
 Reddit Ads, Microsoft Ads, Google Analytics 4, Tag Manager, Search Console, Merchant Center and
-Business Profile. Every change is shown to you first and runs only after you
-approve it, and ad budgets are checked against a daily spend cap you set.
+Business Profile.
+
+Ask where your ad budget is being wasted, why conversions dropped or which search terms to
+block, and get the answer from your live accounts instead of exported reports. When something
+needs fixing, the assistant prepares the change and makes it only after you say yes, and it
+can never set a daily budget above the limit you choose.
 
 ## How do I connect my AI assistant? 🔌
 
