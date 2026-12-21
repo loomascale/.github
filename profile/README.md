@@ -22,14 +22,6 @@ needs fixing, the assistant prepares the change and makes it only after you say 
 
 Then ask: *"Find wasted spend in my Google Ads account over the last 30 days."*
 
-## Which parts are open source? 🛠️
-
-| Repository | What it is |
-|---|---|
-| [agent-plugin](https://github.com/loomascale/agent-plugin) | Plugins and skills for Claude Code, Codex, Cursor, Gemini CLI, Antigravity and Grok Build: waste audits, budget pacing, conversion tracking checks, paused campaign drafts |
-| [ads-mcp](https://github.com/loomascale/ads-mcp) | Self-hostable MCP server for Google Ads, with spend guardrails enforced server-side. Run it with `docker compose up` |
-| [ad-events](https://github.com/loomascale/ad-events) | One `event_id` across browser pixels and server Conversions APIs, so Meta, Google Ads and ChatGPT Ads count each conversion once. `npm install ad-events` |
-
 ## How much does it cost?
 
 A 7-day free trial with no card, then a permanent read-only Free plan.
